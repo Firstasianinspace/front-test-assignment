@@ -2,7 +2,7 @@
 
 A single-page mobile paywall for the **Amaya** brand, built as a test assignment for a Middle Frontend Developer position. The user compares annual and monthly plans, selects a subscription, and confirms the choice.
 
-**Demo:** [https://front-test-nine-lime.vercel.app/](https://front-test-nine-lime.vercel.app/)
+**Demo:** [https://front-test-assignment.vercel.app/](https://front-test-assignment.vercel.app/)
 
 > ⚠️ This is a **mobile-first WebView paywall**. For the intended experience, please open on a phone or use Chrome DevTools with device emulation (e.g., iPhone 12, Slow 4G). The skeleton, font-loading, and performance optimisations are specifically designed for WebView startup delays.
 
@@ -100,7 +100,7 @@ Audit performed on the production build (`pnpm build` + `pnpm preview`) with mob
 
 ### Production (Vercel Speed Insights)
 
-Real-user metrics from the [deployed demo](https://front-test-nine-lime.vercel.app/) — mobile, production, last 7 days:
+Real-user metrics from the [deployed demo](https://front-test-assignment.vercel.app/) — mobile, production, last 7 days:
 
 ![Vercel Speed Insights — mobile production metrics](./VercelMetrics.png)
 
