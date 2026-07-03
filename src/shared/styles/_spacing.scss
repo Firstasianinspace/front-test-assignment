@@ -1,0 +1,43 @@
+$spacing-xs: 0.25rem;
+$spacing-sm: 0.5rem;
+$spacing-md: 1rem;
+$spacing-lg: 1.25rem;
+$spacing-xl: 1.5rem;
+
+// Layout — 390px frame, 32px padding → 326px content column
+$page-padding-inline: 2rem;
+$page-padding-block: 2rem;
+$page-section-gap: 1.5rem;
+$page-content-max-width: 20.375rem;
+
+$features-padding-y: 1.25rem;
+$features-padding-x: 1.5rem;
+
+$heading-gap: 0.5rem;
+
+$footer-padding-top: 1.5rem;
+$footer-internal-gap: 1.125rem;
+
+$touch-target-min: 3.625rem;
+$border-radius-md: 0.75rem;
+$border-radius-pill: 999px;
+
+$option-padding: 1.25rem;
+$option-gap: 1rem;
+
+$button-depth: 4px;
+
+$focus-ring-width: 2px;
+$focus-ring-offset: 2px;
+
+// Motion (transform + opacity only)
+$transition-duration: 0.15s;
+$transition-duration-selection: 0.25s;
+$option-scale-selected: 1.02;
+
+$entrance-duration: 300ms;
+$entrance-offset: 16px;
+$entrance-stagger: 80ms;
+
+$cta-breathe-duration: 3.5s;
+$cta-breathe-scale: 1.02;

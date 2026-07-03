@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Подписка</title>
+    <link rel="stylesheet" href="/critical.css" />
+    <link
+      rel="preload"
+      href="/logo.svg"
+      as="image"
+      type="image/svg+xml"
+    />
+    <style>
+      @font-face {
+        font-family: Inter;
+        font-style: normal;
+        font-weight: 400;
+        font-display: swap;
+        src: url('/fonts/Inter-Regular.woff2') format('woff2');
+      }
+
+      @font-face {
+        font-family: Inter;
+        font-style: normal;
+        font-weight: 700;
+        font-display: swap;
+        src: url('/fonts/Inter-Bold.woff2') format('woff2');
+      }
+    </style>
+  </head>
+  <body>
+    <div id="app">
+      <main class="paywall-page" aria-label="Загрузка">
+        <div class="paywall-page__container">
+          <section class="paywall-page__brand">
+            <h1 class="paywall-page__logo">
+              <img
+                class="paywall-page__logo-image"
+                src="/logo.svg"
+                alt="Amaya"
+                width="128"
+                height="35"
+                decoding="async"
+              />
+            </h1>
+
+            <div class="paywall-page__features">
+              <ul class="skeleton-features">
+                <li class="skeleton-features__item">
+                  <span class="skeleton-box skeleton-box--bullet"></span>
+                  <span class="skeleton-feature skeleton-feature--1"></span>
+                </li>
+                <li class="skeleton-features__item">
+                  <span class="skeleton-box skeleton-box--bullet"></span>
+                  <span class="skeleton-feature skeleton-feature--2"></span>
+                </li>
+                <li class="skeleton-features__item">
+                  <span class="skeleton-box skeleton-box--bullet"></span>
+                  <span class="skeleton-feature skeleton-feature--3"></span>
+                </li>
+              </ul>
+            </div>
+          </section>
+
+          <section class="paywall-page__offer">
+            <header class="paywall-page__heading">
+              <div class="skeleton-title"></div>
+              <div class="skeleton-subtitle"></div>
+            </header>
+
+            <div class="paywall-page__plans-list">
+              <div class="skeleton-plan skeleton-plan--selected"></div>
+              <div class="skeleton-plan"></div>
+            </div>
+          </section>
+
+          <footer class="paywall-page__footer">
+            <div class="skeleton-button"></div>
+            <div class="skeleton-cancel"></div>
+          </footer>
+        </div>
+      </main>
+    </div>
+    <script type="module" src="/src/app/main.ts"></script>
+  </body>
+</html>

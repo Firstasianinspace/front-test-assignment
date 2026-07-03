@@ -1,0 +1,9 @@
+@use 'variables' as *;
+@use 'mixins' as *;
+
+body {
+  @include text-style($text-body);
+
+  color: $color-text-primary;
+  background-color: $color-bg-primary;
+}

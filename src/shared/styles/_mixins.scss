@@ -1,0 +1,56 @@
+@use 'sass:map';
+@use 'variables' as *;
+
+@mixin text-style($token) {
+  font-family: map.get($token, font-family);
+  font-size: map.get($token, font-size);
+  line-height: map.get($token, line-height);
+  font-weight: map.get($token, font-weight);
+}
+
+@mixin flex-center {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+@mixin flex-between {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+@mixin flex-column {
+  display: flex;
+  flex-direction: column;
+}
+
+@mixin truncate {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+@mixin focus-ring {
+  &:focus-visible {
+    outline: $focus-ring-width solid $focus-ring-color;
+    outline-offset: $focus-ring-offset;
+  }
+}
+
+@mixin reduced-motion {
+  @media (prefers-reduced-motion: reduce) {
+    @content;
+  }
+}
+
+@mixin paywall-enter($step) {
+  opacity: 0;
+  animation: paywall-page-enter $entrance-duration ease ($step - 1) * $entrance-stagger forwards;
+
+  @include reduced-motion {
+    opacity: 1;
+    animation: none;
+    transform: none;
+  }
+}

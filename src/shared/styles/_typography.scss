@@ -1,0 +1,52 @@
+// System-ui fallback matches Inter metrics closely during swap
+$font-family-base: Inter, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+
+$font-weight-regular: 400;
+$font-weight-medium: 500;
+$font-weight-bold: 700;
+
+// Semantic text tokens — maps consumed by the text-style mixin
+$text-title: (
+  font-family: $font-family-base,
+  font-size: 1.5rem,
+  line-height: 1.75rem,
+  font-weight: $font-weight-bold,
+);
+
+$text-body: (
+  font-family: $font-family-base,
+  font-size: 1rem,
+  line-height: 1.125rem,
+  font-weight: $font-weight-regular,
+);
+
+// Plan title, plan price, CTA label
+$text-label: (
+  font-family: $font-family-base,
+  font-size: 0.875rem,
+  line-height: 1.125rem,
+  font-weight: $font-weight-bold,
+);
+
+$text-price-old: (
+  font-family: $font-family-base,
+  font-size: 0.875rem,
+  line-height: 1.125rem,
+  font-weight: $font-weight-medium,
+);
+
+// Feature titles, cancellation note
+$text-caption: (
+  font-family: $font-family-base,
+  font-size: 0.75rem,
+  line-height: 0.875rem,
+  font-weight: $font-weight-bold,
+);
+
+// Footer links, legal copy
+$text-caption-secondary: (
+  font-family: $font-family-base,
+  font-size: 0.75rem,
+  line-height: 0.875rem,
+  font-weight: $font-weight-regular,
+);
